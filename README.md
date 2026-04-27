@@ -37,7 +37,7 @@ docker run --rm \
 
 ## GitHub Codespaces
 
-The devcontainer starts the workspace `proxy` script automatically after the Codespace starts. It forwards:
+The devcontainer starts the proxy automatically as the container command. It forwards:
 
 - `8899` as a private proxy port.
 - `8898` as a private HTTP dashboard port.

@@ -9,7 +9,7 @@
       "version": "latest"
     }
   },
-  "overrideCommand": true,
+  "overrideCommand": false,
   "forwardPorts": [
     8899,
     8898
@@ -24,6 +24,5 @@
       "onAutoForward": "openPreview",
       "protocol": "http"
     }
-  },
-  "postStartCommand": "bash .devcontainer/start-proxy.sh"
+  }
 }
