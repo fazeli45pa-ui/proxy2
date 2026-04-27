@@ -1,0 +1,24 @@
+{
+  "name": "proxy",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "overrideCommand": true,
+  "forwardPorts": [
+    8899,
+    8898
+  ],
+  "portsAttributes": {
+    "8899": {
+      "label": "Proxy HTTP/SOCKS5",
+      "onAutoForward": "silent"
+    },
+    "8898": {
+      "label": "Proxy Dashboard",
+      "onAutoForward": "openPreview",
+      "protocol": "http"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/start-proxy.sh"
+}
